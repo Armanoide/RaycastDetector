@@ -5,8 +5,4 @@ edition = "2024"
 
 
 [dependencies]
-objc2 = "0.6.3"             # Core objc2 runtime
-objc2-app-kit = "0.3.2"     # Safe bindings for AppKit (NSWorkspace, NSApplication, etc.)
-core-foundation = "0.9"     # For CF types
-core-foundation-sys = "0.8" # Low-level CF bindings
-accessibility = "0.2"       # AXUIElement wrapper for macOS Accessibility API
+accessibility = "0.2" # AXUIElement wrapper for macOS Accessibility API
